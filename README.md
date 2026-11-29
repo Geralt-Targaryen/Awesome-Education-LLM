@@ -258,3 +258,5 @@ Large Language Models (LLMs) are increasingly prevalent in every aspect of our l
 ### Others
 
 - "EduNLP: Towards a Unified and Modularized Library for Educational Resources" [2024-06] [[paper](https://arxiv.org/abs/2406.01276)]
+
+- [Whiteboard AI Tutor](https://github.com/molly554/whiteboard-ai-tutor) — Open-source structured whiteboard lesson player and maintainer-published model-comparison benchmark; a reference implementation, not a peer-reviewed paper or classroom-effectiveness result.
